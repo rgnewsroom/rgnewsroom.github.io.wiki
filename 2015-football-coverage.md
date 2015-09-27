@@ -11,7 +11,7 @@ Provide in-game text and visual updates to someone either watching the game at h
 * Update the game story with quarter updates emailed in from Hansen.
 * Keep an eye on photos. This is dependent on whether they are using SSP, the system or FTP.
 * If push notifications on the app at kickoff, and after each quarter. I usually copy/paste push notifications into Twitter and tweet out those updates as well.
-* At half, take a breath. Tweet out top news story at the moment. I've found that news stories get lots of traffic during games. Read: When people are watching the game they don't really care about our updates file but they will read non-related news stories while watching the game.
+* At half, take a breath. Tweet out top news story at the moment. I've found that news stories get lots of traffic during games. Read: When people are watching the game they don't really care about our updates file but they will read non-related news stories while watching the game. This might be something we want to explore more of in the future.
 * Rinse and repeat for second half.
 * Make sure to do Tweet/Facebook/app push with the final score with a link to the updates which will become the post-story file. Ryan emails this in to the sports desk, I have never received it.
 * Pietsch will send in one or two more videos, do the same for them.
