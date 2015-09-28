@@ -7,7 +7,7 @@
 ### General timeline
 
 * Ryan usually sends in a pre-game story that you need to post if the sports desk can't do it. With that, keep an eye out for any pre-game images that the photogs either input or tweet (they usually just tweet them but they're high enough quality for the web).
-* As the game begins, go into the sp.uofootball.rundate story file and start updates. See below for structure of those. To begin all you need is notes.
+* As the game begins, go into the sp.uofootball.rundate story file and start updates. See below for structure of those. To begin all you need is notes. Also, be sure to update the headline with changes to the score.
 * Carl has a WebSummary structure set up in the story file for the front page. When the game starts I often switch out the generic gameday info (time, channel, tickets, etc.) and replace it with an image and caption.
 ![screen shot 2015-09-26 at 6 32 41 pm](https://cloud.githubusercontent.com/assets/4853944/10142927/6d1f5232-65ca-11e5-8017-ac2d484ffa48.png)
 * As the first half progresses there should be a Pietsch video, make sure there aren't any typos in the caption (via Brightcove) and add that video to the story file and it's own web.vid- file. Send Pietsch the bit.ly links for those stories so he can tweet them.
@@ -32,6 +32,6 @@ Notes (typed by you watching the game, includes but isn't limited to: major play
 
 Scoring summary (pasted in from Hansen Twitter, minus the quarter)
 
-**Note:** An example file from the last game can be viewed here: web.football-demo.0926
+**Note:** An example file from the last game can be viewed here: [web.football-demo.0926](http://registerguard.com/rg/demo/33550901-300/final-utah-62-oregon-20.html.csp)
 
 ![screen shot 2015-09-26 at 6 39 34 pm](https://cloud.githubusercontent.com/assets/4853944/10142886/366b3b3e-65ca-11e5-9839-cd27421e3f83.png)
