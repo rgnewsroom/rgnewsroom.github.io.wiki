@@ -32,4 +32,6 @@ Notes (typed by you watching the game, includes but isn't limited to: major play
 
 Scoring summary (pasted in from Hansen Twitter, minus the quarter)
 
+**Note:** An example file from the last game can be viewed here: web.football-demo.0926
+
 ![screen shot 2015-09-26 at 6 39 34 pm](https://cloud.githubusercontent.com/assets/4853944/10142886/366b3b3e-65ca-11e5-9839-cd27421e3f83.png)
